@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "maps": {
+    "yu_jing": {
+      "name": "遇境",
+      "version": "1.0.0",
+      "cloud_sha256": "8d2786b18ad398174aec75590e3b50c5faeefbd731a9d5016e83c59d9ec284a1",
+      "map": {
+        "release": "yu_jing-v1.0.0",
+        "asset": "yu_jing-v1.0.0.zip",
+        "sha256": "6326d57aa196ba7f18f3e425c12ac8edb1620a272d47384ce1e19d0197167973",
+        "size": 153799796
+      },
+      "targets": {
+        "path": "map_targets/yu_jing.json",
+        "version": "1.0.0",
+        "count": 6,
+        "sha256": "0b7e08bdef6a9c0d799ef931c46a7cf9b12630ebfb05220b7fc8525cde256870"
+      }
+    }
+  }
+}
